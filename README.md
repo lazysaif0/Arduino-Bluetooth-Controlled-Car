@@ -119,7 +119,7 @@ Arduino-Bluetooth-Controlled-Car/
     ├── car-front.jpg
     ├── car-side.jpg
     ├── car-top.jpg
-    └── circuit-diagram.png
+    └── Circuit_Diagram.png
 ```
 
 ## 🔮 Possible Future Improvements
