@@ -75,29 +75,21 @@ Arduino sketch.
 
 ### Pin Connections
 
-Fill in this table using your actual wiring and Arduino sketch before
-publishing.
-
   -----------------------------------------------------------------------
   Component                           Arduino connection
   ----------------------------------- -----------------------------------
-  HC-05 TXD                           Arduino Bluetooth RX --- confirm
-                                      pin
+  HC-05 TXD                           RX (D0)
 
-  HC-05 RXD                           Arduino Bluetooth TX through a
-                                      voltage divider --- confirm pin
+  HC-05 RXD                           TX (D1)
 
-  L298N IN1                           TBD
+  L298N IN1                           D3
 
-  L298N IN2                           TBD
+  L298N IN2                           D5
 
-  L298N IN3                           TBD
+  L298N IN3                           D6
 
-  L298N IN4                           TBD
+  L298N IN4                           D7
 
-  L298N ENA                           TBD
-
-  L298N ENB                           TBD
   -----------------------------------------------------------------------
 
 **Wiring note:** The HC-05 RX input is designed for approximately 3.3 V
@@ -112,39 +104,6 @@ board and power arrangement before connecting the battery.
 -   Bluetooth serial controller app for Android
 -   Any libraries required by the project code
 
-### Libraries
-
-Add the exact library names and versions used by your final Arduino
-sketch here. If the sketch uses only built-in Arduino functionality,
-state that no additional library is required.
-
-## 🚀 Getting Started
-
-1.  Clone or download this repository:
-
-    ``` bash
-    git clone YOUR_REPOSITORY_URL
-    ```
-
-2.  Open the `.ino` file in Arduino IDE.
-
-3.  Check that the pin definitions in the code match the actual wiring.
-
-4.  Install any libraries required by the sketch.
-
-5.  Connect the Arduino Uno to your computer.
-
-6.  Select **Arduino Uno** and the correct port in Arduino IDE.
-
-7.  Upload the sketch.
-
-8.  Pair your phone with the HC-05 module. Use the pairing code
-    configured for your module if prompted.
-
-9.  Open a Bluetooth serial controller app and connect to the HC-05.
-
-10. Test the movement controls with the car safely supported so its
-    wheels can move freely, then test it on a clear floor.
 
 ## 📂 Repository Structure
 
@@ -187,11 +146,11 @@ Previously developed: **Arduino Obstacle Avoiding Car** --- an
 autonomous robot using an ultrasonic sensor and servo motor to detect
 and avoid obstacles.
 
-Add the link to that repository here: `ORIGINAL_REPOSITORY_URL`
+Add the link to that repository here: `[Obstacle Avoiding Car](https://github.com/lazysaif0/Obstacle-Avoiding-Robot)`
 
 ## 👨‍💻 Author
 
-Computer Engineering Student
+Saif Sajid
 
 **Project Category:** Embedded Systems \| Robotics \| Wireless
 Communication\
